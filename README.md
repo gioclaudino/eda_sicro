@@ -1,21 +1,26 @@
 # Análise Exploratória de Dados - SICRO
 
-Este repositório contém uma análise exploratória de dados (EDA) aplicada ao **SICRO** (Sistema de Custos Referenciais de Obras), uma base de dados do **DNIT (Departamento Nacional de Infraestrutura de Transportes)** utilizada para compor orçamentos de insumos e serviços em obras rodoviárias e de infraestrutura. Realizei esse EDA na curso de "Programação em Python para Data Science", realizado no SENAI Ipiranga. 
+Análise exploratória dos preços de mão de obra do **SICRO** (Sistema de Custos Referenciais de Obras), do **DNIT (Departamento Nacional de Infraestrutura de Transportes)**, usado para compor orçamentos de obras de infraestrutura. Realizei esse exercício no curso "Programação em Python para Data Science", no SENAI Ipiranga, e revisei a análise depois da entrega.
 
 ## Estrutura
-- `EDA_SICRO.ipynb`: notebook Jupyter com a análise exploratória.
-- `eda_sicro.py`: código Python com a análise exploratória.
-- `mdo_df (1).csv`: base de dados já filtrada para insumos do tipo mão de obra, que foi o foco da análise exploratória.
+- `EDA_SICRO.ipynb`: notebook com a análise, resultados e gráficos.
+- `eda_sicro.py`: o mesmo código em formato de script.
+- `mdo_df.csv`: base já filtrada para insumos de mão de obra. A base completa do SICRO não está no repositório.
 
-## Conteúdo
-- Importação e exploração da base SICRO.  
-- Estatísticas descritivas.  
-- Visualizações gráficas.  
-- Identificação de padrões e insights.  
+## Principais resultados
+Comparando o mesmo cargo na mesma UF, entre janeiro/2022 e abril/2023 (valores nominais):
+- preço por hora: aumento mediano de 10,8%;
+- preço por mês: aumento mediano de 8,5%.
+
+## Cuidados com os dados
+- Valores por hora e por mês são analisados separadamente.
+- Julho/2023 foi excluído por parecer incompleto, e a base não tem outubro/2022.
+
+## Como executar
+Com `mdo_df.csv` na mesma pasta: abra o notebook ou rode `python eda_sicro.py`.
 
 ## Tecnologias
-- **Python**, **Jupyter Notebook**  
-- Bibliotecas: `pandas`, `matplotlib`, `seaborn`, `numpy`  
+Python, Jupyter Notebook, pandas, NumPy, Matplotlib e Seaborn.
 
 ## Referência
-- [DNIT - SICRO](https://www.gov.br/dnit/pt-br)  
+- [DNIT - Relatórios SICRO](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-referenciais/sistemas-de-custos/sicro/relatorios/relatorios-sicro)
