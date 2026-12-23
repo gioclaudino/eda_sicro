@@ -16,6 +16,17 @@ Entre janeiro/2022 e abril/2023:
 - **Estados:** nos valores mensais, RJ, SP, MG e ES têm as maiores medianas, muito próximas entre si.
 - **Outliers:** concentram-se em cargos especializados, como geólogo e engenheiros. Nordeste e Norte têm mais casos por reunirem mais estados, mas a proporção é igual em todas as regiões.
 
+## Amostra de alguns gráficos
+
+### Evolução da mediana
+![Mediana dos preços por hora e por mês ao longo do tempo](grafico_evolucao.png)
+
+### Comparação entre regiões
+![Boxplots dos preços por região](grafico_regioes.png)
+
+### Mediana por estado
+![Mediana dos preços por UF](grafico_estados.png)
+
 ## Cuidados com os dados
 - Valores por hora e por mês são analisados separadamente.
 - Julho/2023 foi excluído por parecer incompleto, e a base não tem outubro/2022.
