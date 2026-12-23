@@ -8,9 +8,13 @@ Análise exploratória dos preços de mão de obra do **SICRO** (Sistema de Cust
 - `mdo_df.csv`: base já filtrada para insumos de mão de obra. A base completa do SICRO não está no repositório.
 
 ## Principais resultados
-Comparando o mesmo cargo na mesma UF, entre janeiro/2022 e abril/2023 (valores nominais):
-- preço por hora: aumento mediano de 10,8%;
-- preço por mês: aumento mediano de 8,5%.
+Entre janeiro/2022 e abril/2023:
+
+- **Evolução:** os preços subiram. Comparando o mesmo cargo na mesma UF, o aumento mediano foi de 10,8% no valor por hora e 8,5% no mensal (valores nominais).
+- **Distribuição:** a maioria dos valores é baixa, e poucos cargos de remuneração alta puxam a média para cima.
+- **Regiões:** o Sudeste tem a maior mediana. A menor é a do Norte (hora) e a do Centro-Oeste (mês). O Centro-Oeste teve a maior alta no valor por hora (12,5%).
+- **Estados:** nos valores mensais, RJ, SP, MG e ES têm as maiores medianas, muito próximas entre si.
+- **Outliers:** concentram-se em cargos especializados, como geólogo e engenheiros. Nordeste e Norte têm mais casos por reunirem mais estados, mas a proporção é igual em todas as regiões.
 
 ## Cuidados com os dados
 - Valores por hora e por mês são analisados separadamente.
